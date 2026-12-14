@@ -10,7 +10,7 @@
                                                        
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = '2026060100';
+$plugin->version = '2026121400';
 $plugin->requires = '2026041000';
 $plugin->component = 'theme_ikbfu';
 $plugin->dependencies = [                                                                                                           

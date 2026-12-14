@@ -12,3 +12,6 @@ defined('MOODLE_INTERNAL') || die();
 $string['choosereadme'] = 'Тема Балтийского федерального университета им. И. Канта.';
 $string['pluginname'] = 'IKBFU';
 $string['default_authors'] = 'БФУ им. И. Канта';
+
+// Подпись на фоновой картинке страницы входа по умолчанию, сгенерированной ИИ (используется в lib.php).
+$string['aigeneratedimage'] = 'Изображение сгенерировано ИИ';

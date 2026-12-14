@@ -19,6 +19,9 @@ $string['pluginname'] = 'IKBFU';
 $string['configtitle'] = 'IKBFU settings';
 $string['default_authors'] = 'БФУ им. И. Канта';
 
+// Label shown over the default AI-generated login background image (used by the extra SCSS callback in lib.php).
+$string['aigeneratedimage'] = 'AI-generated image';
+
 // From Boost
 $string['advancedsettings'] = 'Advanced settings';
 $string['backgroundimage'] = 'Background image';
