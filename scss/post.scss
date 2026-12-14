@@ -452,7 +452,9 @@
   margin-bottom: auto;
 }
 
-Page width incourse
+// Page width incourse. Standard and limitedwidth (all course pages in Moodle 5.3)
+// layouts: Boost caps .main-inner at $course-content-maxwidth (1088px, set in pre.scss).
+// These rules keep it explicit and extend the same width to H5P and Questionnaire pages.
 .pagelayout-standard #page.drawers .main-inner, body.limitedwidth #page.drawers .main-inner {
   max-width: 1088px;
 }

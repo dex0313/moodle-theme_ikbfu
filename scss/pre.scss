@@ -1,1 +1,10 @@
 // Pre SCSS for the theme.
+
+// Moodle 5.3 anchors the course index and block drawers, their toggle buttons and
+// the floating footer to the edges of the page content ($course-content-maxwidth,
+// see theme/boost/scss/moodle/drawer.scss and layout.scss).
+// This theme widens the content area to 1088px (see post.scss), so the variable
+// must match. Otherwise the drawers are positioned for the 830px Boost default
+// and cover the left edge of the course content when the course index drawer is
+// open on course pages (body.limitedwidth).
+$course-content-maxwidth: 1088px;
